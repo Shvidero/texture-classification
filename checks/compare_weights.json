@@ -1,0 +1,20 @@
+{
+  "base.pt": {
+    "changed": [
+      "classifier.1.weight",
+      "classifier.1.bias"
+    ],
+    "equal_keys": 358,
+    "total_keys": 360,
+    "ref_sha256": "819a4d4daa0edaff2bb9bb85ed07d55a8efa9d4cbe6f5ea548fe9c00306e3b16"
+  },
+  "myrun1.pt": {
+    "changed": [
+      "classifier.1.weight",
+      "classifier.1.bias"
+    ],
+    "equal_keys": 358,
+    "total_keys": 360,
+    "ref_sha256": "38c93a1590e13134e884b7141aaaa4c02ec8c63abab74315ff20ba36caef0759"
+  }
+}

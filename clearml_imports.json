@@ -1,0 +1,12 @@
+{
+  "train": {
+    "offline_id": "offline-45189006b0594b7bbb38da061403644a",
+    "online_id": "95007b55964e4b6b80f0b0afbf65886d",
+    "url": "https://app.clear.ml/projects/a792b4e3b33242029fc0a22c7108e4a2/experiments/95007b55964e4b6b80f0b0afbf65886d/output/log"
+  },
+  "test": {
+    "offline_id": "offline-fff3da4b9cc24ab2999c5b3dbe76dcf4",
+    "online_id": "59b22a83324e410f8bd0ea60c8e4a663",
+    "url": "https://app.clear.ml/projects/a792b4e3b33242029fc0a22c7108e4a2/experiments/59b22a83324e410f8bd0ea60c8e4a663/output/log"
+  }
+}

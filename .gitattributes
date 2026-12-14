@@ -1,0 +1,8 @@
+* text=auto
+*.py -text
+*.csv -text
+*.json -text
+*.pt binary
+*.zip binary
+*.md text eol=lf
+*.yaml text eol=lf

@@ -1,0 +1,31 @@
+{
+  "split": "test",
+  "metrics": {
+    "correct": 1435,
+    "total": 1880,
+    "accuracy": 0.7632978723404256,
+    "macro_f1": 0.7610317005654017,
+    "loss": 0.858665406703949
+  },
+  "image_count": 1880,
+  "batch": 8,
+  "model_sha256": "d7beead8a2a88506f31a901647cee5659531318e66da7c6b6f1f2199838e5a6b",
+  "task_id": "offline-45189006b0594b7bbb38da061403644a",
+  "run": "texture",
+  "device": "cuda",
+  "peak_allocated_MiB": 1634.1,
+  "input_sizes": [
+    "f160",
+    "c256",
+    "c384",
+    "f640",
+    "f960"
+  ],
+  "mirror": [
+    "f160",
+    "c256",
+    "c384",
+    "f640"
+  ],
+  "method": "FP32, per-image mean of logits at f160, c256, c384, f640, f960, horizontal flips for f160, c256, c384, f640"
+}

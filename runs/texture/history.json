@@ -1,0 +1,182 @@
+[
+  {
+    "epoch": 1,
+    "optimizer_iterations": 1,
+    "train": {
+      "correct": 2377,
+      "total": 3187,
+      "accuracy": 0.7458424850957013,
+      "macro_f1": 0.7400571090186657,
+      "loss": 1.2210084199905396
+    },
+    "val": {
+      "correct": 378,
+      "total": 564,
+      "accuracy": 0.6702127659574468,
+      "macro_f1": 0.6500496210314797,
+      "loss": 1.5380799770355225
+    }
+  },
+  {
+    "epoch": 2,
+    "optimizer_iterations": 6,
+    "train": {
+      "correct": 3111,
+      "total": 3187,
+      "accuracy": 0.9761531220583621,
+      "macro_f1": 0.9760272177279854,
+      "loss": 0.1430518478155136
+    },
+    "val": {
+      "correct": 423,
+      "total": 564,
+      "accuracy": 0.75,
+      "macro_f1": 0.746286804750753,
+      "loss": 0.9041450619697571
+    }
+  },
+  {
+    "epoch": 3,
+    "optimizer_iterations": 11,
+    "train": {
+      "correct": 3183,
+      "total": 3187,
+      "accuracy": 0.9987449011609665,
+      "macro_f1": 0.9987277303307395,
+      "loss": 0.06862210482358932
+    },
+    "val": {
+      "correct": 434,
+      "total": 564,
+      "accuracy": 0.7695035460992907,
+      "macro_f1": 0.7659255818484604,
+      "loss": 0.8998189568519592
+    }
+  },
+  {
+    "epoch": 4,
+    "optimizer_iterations": 16,
+    "train": {
+      "correct": 3186,
+      "total": 3187,
+      "accuracy": 0.9996862252902416,
+      "macro_f1": 0.999687091968502,
+      "loss": 0.06423264741897583
+    },
+    "val": {
+      "correct": 435,
+      "total": 564,
+      "accuracy": 0.7712765957446809,
+      "macro_f1": 0.7676880616682945,
+      "loss": 0.8972230553627014
+    }
+  },
+  {
+    "epoch": 5,
+    "optimizer_iterations": 21,
+    "train": {
+      "correct": 3186,
+      "total": 3187,
+      "accuracy": 0.9996862252902416,
+      "macro_f1": 0.999687091968502,
+      "loss": 0.06684307754039764
+    },
+    "val": {
+      "correct": 434,
+      "total": 564,
+      "accuracy": 0.7695035460992907,
+      "macro_f1": 0.7655429449903377,
+      "loss": 0.9007785320281982
+    }
+  },
+  {
+    "epoch": 6,
+    "optimizer_iterations": 26,
+    "train": {
+      "correct": 3186,
+      "total": 3187,
+      "accuracy": 0.9996862252902416,
+      "macro_f1": 0.999687091968502,
+      "loss": 0.06519882380962372
+    },
+    "val": {
+      "correct": 434,
+      "total": 564,
+      "accuracy": 0.7695035460992907,
+      "macro_f1": 0.7660247032704308,
+      "loss": 0.897134006023407
+    }
+  },
+  {
+    "epoch": 7,
+    "optimizer_iterations": 31,
+    "train": {
+      "correct": 3186,
+      "total": 3187,
+      "accuracy": 0.9996862252902416,
+      "macro_f1": 0.999687091968502,
+      "loss": 0.06573480367660522
+    },
+    "val": {
+      "correct": 436,
+      "total": 564,
+      "accuracy": 0.7730496453900709,
+      "macro_f1": 0.7698146074766163,
+      "loss": 0.8980055451393127
+    }
+  },
+  {
+    "epoch": 8,
+    "optimizer_iterations": 36,
+    "train": {
+      "correct": 3186,
+      "total": 3187,
+      "accuracy": 0.9996862252902416,
+      "macro_f1": 0.999687091968502,
+      "loss": 0.06572262197732925
+    },
+    "val": {
+      "correct": 436,
+      "total": 564,
+      "accuracy": 0.7730496453900709,
+      "macro_f1": 0.7698565297849586,
+      "loss": 0.8975768685340881
+    }
+  },
+  {
+    "epoch": 9,
+    "optimizer_iterations": 40,
+    "train": {
+      "correct": 3186,
+      "total": 3187,
+      "accuracy": 0.9996862252902416,
+      "macro_f1": 0.999687091968502,
+      "loss": 0.06582149118185043
+    },
+    "val": {
+      "correct": 436,
+      "total": 564,
+      "accuracy": 0.7730496453900709,
+      "macro_f1": 0.7698565297849586,
+      "loss": 0.8975510001182556
+    }
+  },
+  {
+    "epoch": 10,
+    "optimizer_iterations": 45,
+    "train": {
+      "correct": 3186,
+      "total": 3187,
+      "accuracy": 0.9996862252902416,
+      "macro_f1": 0.999687091968502,
+      "loss": 0.06578495353460312
+    },
+    "val": {
+      "correct": 436,
+      "total": 564,
+      "accuracy": 0.7730496453900709,
+      "macro_f1": 0.7698565297849586,
+      "loss": 0.8974270224571228
+    }
+  }
+]

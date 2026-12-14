@@ -1,0 +1,28 @@
+services:
+  train:
+    build: .
+    image: dtd-ra4:local
+    gpus: all
+    shm_size: 2gb
+    environment:
+      CLEARML_CONFIG_FILE: /app/clearml.conf
+    volumes:
+      - ${DTD_DATA:-./data}:/app/data:ro
+      - ./weights:/app/weights
+      - ./runs:/app/runs
+      - ./cache:/app/cache
+      - ./checks:/app/checks
+      - ./study:/app/study:ro
+      - ./tracker:/app/tracker
+    command: python -m src.train_final
+  api:
+    build: .
+    image: dtd-ra4:local
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./weights:/app/weights:ro
+    environment:
+      WEIGHTS: ${WEIGHTS:-weights/texture.pt}
+    command: uvicorn src.api:app --host 0.0.0.0 --port 8000
+

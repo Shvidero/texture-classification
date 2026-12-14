@@ -1,0 +1,22 @@
+{
+  "split": "test",
+  "metrics": {
+    "correct": 1389,
+    "total": 1880,
+    "accuracy": 0.7388297872340426,
+    "macro_f1": 0.7376437616773873,
+    "loss": 0.9397220015525818
+  },
+  "image_count": 1880,
+  "batch": 8,
+  "model_sha256": "e3f8153decdbb71e7327234b35ecd0ec29c257db020c2357f50ee41fc537e984",
+  "task_id": "offline-ba81e38a8c5a4bfba9c934db7268318f",
+  "run": "best",
+  "device": "cuda",
+  "peak_allocated_MiB": 469.88,
+  "input_sizes": [
+    "c256",
+    "c512"
+  ],
+  "method": "mean logits, direct FP32, no cache"
+}

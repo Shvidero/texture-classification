@@ -1,0 +1,9 @@
+torch==2.6.0
+torchvision==0.21.0
+Pillow==11.2.1
+clearml==1.18.0
+fastapi==0.115.11
+uvicorn==0.34.0
+python-multipart==0.0.20
+numpy==1.26.4
+

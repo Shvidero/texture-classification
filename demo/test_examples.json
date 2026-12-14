@@ -1,0 +1,44 @@
+[
+  {
+    "file": "banded/banded_0002.jpg",
+    "target": "banded",
+    "prediction": "banded",
+    "probability": "0.8182278871536255",
+    "correct": "1"
+  },
+  {
+    "file": "crystalline/crystalline_0057.jpg",
+    "target": "crystalline",
+    "prediction": "crystalline",
+    "probability": "0.6783884167671204",
+    "correct": "1"
+  },
+  {
+    "file": "chequered/chequered_0042.jpg",
+    "target": "chequered",
+    "prediction": "chequered",
+    "probability": "0.9153818488121033",
+    "correct": "1"
+  },
+  {
+    "file": "dotted/dotted_0101.jpg",
+    "target": "dotted",
+    "prediction": "polka-dotted",
+    "probability": "0.6712336540222168",
+    "correct": "0"
+  },
+  {
+    "file": "lined/lined_0024.jpg",
+    "target": "lined",
+    "prediction": "banded",
+    "probability": "0.6627346277236938",
+    "correct": "0"
+  },
+  {
+    "file": "grid/grid_0035.jpg",
+    "target": "grid",
+    "prediction": "meshed",
+    "probability": "0.5511886477470398",
+    "correct": "0"
+  }
+]

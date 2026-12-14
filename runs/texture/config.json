@@ -1,0 +1,49 @@
+{
+  "run": "texture",
+  "architecture": "EfficientNet-B0",
+  "classes": 47,
+  "pretrained": "efficientnet_b0.ra4_e3600_r224_in1k",
+  "base_task": "c518c7fafd604e91afd2008e03430766",
+  "base_sha256": "819a4d4daa0edaff2bb9bb85ed07d55a8efa9d4cbe6f5ea548fe9c00306e3b16",
+  "split_sha256": "fc1cd80aeb21bec51cc11d6aaf576265ecef49db4e802bf05e8998552d7dbd4a",
+  "dataset": "DTD partition 1, 3187/564/1880",
+  "train_recipe": "c192 f192 c256 f256 c384 f384 c512 f512 r256 r384",
+  "train_views_per_image": 24,
+  "val_specs": [
+    "f160",
+    "c256",
+    "c384",
+    "f640",
+    "f960"
+  ],
+  "mirror": [
+    "f160",
+    "c256",
+    "c384",
+    "f640"
+  ],
+  "inference": "FP32, per-image mean of logits at f160, c256, c384, f640, f960, horizontal flips for f160, c256, c384, f640",
+  "input": "RGB, bicubic, mean=std=0.5",
+  "seed": 42,
+  "dtype": "FP32",
+  "changed_keys": [
+    "classifier.1.weight",
+    "classifier.1.bias"
+  ],
+  "model_params": 4067755,
+  "method": "whi0.1",
+  "C": 70.0,
+  "epochs": 10,
+  "iterations_per_epoch": 5,
+  "optimizer": "L-BFGS, strong_wolfe, history_size=12",
+  "loss": "cross entropy + L2",
+  "training": "one linear layer, bias computed from train mean",
+  "experiment": "balanced_whi0.1_70_10/xl_span",
+  "batch_size": 76488,
+  "selection": "fixed last step from Train CV and Val",
+  "device": "cuda",
+  "torch": "2.6.0+cu124",
+  "torchvision": "0.21.0+cu124",
+  "pillow": "13.0.0",
+  "peak_training_MiB": 1165.25
+}

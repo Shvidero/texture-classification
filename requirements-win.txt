@@ -1,0 +1,9 @@
+# Versions used for the Windows run, Python 3.11.3. Install torch and torchvision with CUDA 12.4.
+torch==2.6.0
+torchvision==0.21.0
+Pillow==13.0.0
+clearml==1.18.0
+fastapi==0.115.11
+uvicorn==0.34.0
+python-multipart==0.0.20
+numpy==2.4.6

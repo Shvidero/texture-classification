@@ -1,0 +1,43 @@
+{
+  "lock_utc": "2026-12-14T05:32:25.873745+00:00",
+  "chosen": {
+    "experiment": "balanced_whi0.1_70_10",
+    "rule": "xl_span",
+    "specs": "f160 c256 c384 f640 f960:1 f960:1",
+    "passes": "9",
+    "cv42_acc": "0.7587072481957954",
+    "cv42_f1": "0.7567749265750217",
+    "cv2026_acc": "0.7536868528396611",
+    "cv2026_f1": "0.7517773226828395",
+    "val_acc": "0.7730496453900709",
+    "val_f1": "0.7698565297849586",
+    "score": "0.7584798875761665",
+    "loss": "0.8999136209487916"
+  },
+  "rule": "One fixed set of weights, same per-image inference for validation, API and test. Both scores >= 0.75 before rounding.",
+  "validation": {
+    "correct": 436,
+    "total": 564,
+    "accuracy": 0.7730496453900709,
+    "macro_f1": 0.7698565297849586,
+    "loss": 0.8974270820617676
+  },
+  "sha256": {
+    "weights/base.pt": "819a4d4daa0edaff2bb9bb85ed07d55a8efa9d4cbe6f5ea548fe9c00306e3b16",
+    "weights/texture.pt": "d7beead8a2a88506f31a901647cee5659531318e66da7c6b6f1f2199838e5a6b",
+    "split.json": "fc1cd80aeb21bec51cc11d6aaf576265ecef49db4e802bf05e8998552d7dbd4a",
+    "src/core.py": "beacfcf4691f34fa67a15b21e41fa08eafea5411c2ebc5c61731d36bd3da83e4",
+    "src/train_final.py": "a515a7dd926715e52463cd769043334c299d493ba734f829a90c91e38f6201e8",
+    "src/compare.py": "03c27527a8c996a78b0ae40f3fcbca8e706df6deba224a350b8a78633aa54e1f",
+    "src/evaluate.py": "1b513a07de8b6ea594a2d643a61c32524a3d6d048e3d7818bf79d1bbcba188b3",
+    "src/protocol.py": "cd8abb981b1fc798c57558f7ef7e314ff3488ee5215f2c0fb47c0f648523553e",
+    "src/augment.py": "ce7fd172c9d964c6959c35c48569ccd98b49380ba3e2647ba2909d8c775a1fa6",
+    "src/final_test.py": "f450d8f2be93c382615043838d3aba252ad6a35fd2103f70f9d09821ab0d6161",
+    "src/api.py": "4211425f1c24e6807225325e6e9c7f73c999d59760dd6b000c2412abf9a8e5a8",
+    "checks/texture/val.json": "17da25bdd0d1ab03c297772e029186e3d2d1bb90be30d328e9edf7507db5d780",
+    "runs/texture/config.json": "7f298416e7d45869f8786f90d90043c45ada860fc467d3021fa16ae34dabc42a",
+    "study/choice.json": "ff120d790329914f24431aed70a0420fa5ddb053d4d9fef3849815b2cb441df4",
+    "study/confirmation.csv": "083f1f9b3a57696b0a5d1e977c58186adc01a121fb898982e629e17d2fb76ffa",
+    "study/summary.csv": "dc0ad960aae6b17fa754bc9b2d07afc042d28023d4c2478020309f029bf12781"
+  }
+}
